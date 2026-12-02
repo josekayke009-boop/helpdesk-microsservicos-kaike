@@ -1,5 +1,5 @@
 # o build roda a partir da raiz do repositório (por causa da pasta comum/)
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 # não roda como root dentro do contêiner
 RUN useradd --create-home --uid 10001 helpdesk
